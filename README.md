@@ -1,3 +1,5 @@
+
+
 # Augmented Reality with Google Maps in Dart
 
 Display AR objects when users arrive at a specific location
@@ -36,8 +38,8 @@ flutter doctor
     * 2.11. Restart the Android Studio
 3. Clone the project
 ```bash
-git clone https://github.com/binpoi/cross-ux
-cd cross-ux
+git clone https://github.com/congnguyethe/flutter_ar_with_google
+cd flutter_ar_with_google
 flutter pub get
 ```
 4. Open the project using the Android Studio
